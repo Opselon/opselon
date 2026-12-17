@@ -1,65 +1,191 @@
-# Mehrad InanLu — Senior Full-Stack & Systems Engineer
+<div align="center" width="100%">
+<div align="center">
 
-**Rust · Go · Python · C#/.NET · C · TypeScript/React · Swift**
-Websites · Android · iOS · Desktop · Backend APIs · PostgreSQL · Trading Platforms · Network Infrastructure · DevOps · AI Automation · Technical SEO
+<!-- ANIMATED HEADER BANNER -->
+![header](https://itextglow.vercel.app/api/banner?text=OPSELON&sub=%5BSenior-Full-Stack-%26-Systems-Engineer%5D&font=Press+Start+2P&bg1=0a0015&bg2=1e0030&t1=e040fb&t2=7c4dff&sc=a877b1&size=62&subsize=16&width=960&align=center&transparent=0&pattern=dots&patcolor=ffffff&patop=10&animate=glow&shadow=000000&shadowblur=3&shadowx=0&shadowy=3)
 
-📍 Urmia, Iran — Remote (worldwide, teamwork-first) · 🌐 [Portfolio](https://freelancer.opcelon.workers.dev/) · 💬 Telegram: [@Capxi](https://t.me/Capxi)
 
-I'm a senior full-stack and systems engineer with about **7 years** building and operating production software: antifragile engineering for government organizations and technology companies (May 2019–Feb 2022), then freelance and my own businesses (Mar 2022–present). BSc in Computer Engineering–Software, Shahid Beheshti University (2020–2026, GPA 18/20).
+><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Eye%20in%20Speech%20Bubble.png" alt="Eye in Speech Bubble" width="25" height="25" /> *Architecting **intelligent, high-performance systems** — Rust · Go · Python · C#/.NET · TypeScript/React · Trading · DevOps.*<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Growing%20Heart.png" alt="Growing Heart" width="25" height="25" />
 
-I build the whole product and stay responsible after launch — architecture, backend, frontend, database, servers, deployment, and operations. Correctness first: invariants stated explicitly and enforced in code and tests. AI tooling professionally for speed, but every change passes PR review, CI gates, and live verification. Real data only — no invented users, revenue, or metrics.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## Featured work
 
-### 1. NSE / Nexus — International Trading Platform
-**Live:** [nexusverse.space](https://nexusverse.space/) · **Code:** [NSE-Connector (Rust)](https://github.com/Opselon/NSE-Connector) · [NSE-Connector-Bridge (Python/FastAPI)](https://github.com/Opselon/NSE-Connector-Bridge)
-- Lead developer/architect of a production trading platform where engines and auto-trade logic run server-side; the user only opens the Bridge — per-account manual setup is treated as a defect.
-- Fail-closed risk engine: unavailable data, a missing risk profile, or stale inputs mean denial — the system never guesses with a customer's money.
-- Rust backend, React 19 + Vite + TypeScript, PostgreSQL, MT5 Bridge/Connector; strict PR → CI → review → merge with isolated test databases.
+<!-- TYPING ANIMATION -->
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Down.png" alt="Backhand Index Pointing Down" width="50" height="50" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Down.png" alt="Backhand Index Pointing Down" width="50" height="50" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Down.png" alt="Backhand Index Pointing Down" width="50" height="50" /> 
 
-### 2. NexusTradingForexBot — Quantitative Trading Engine
-**Code:** [github.com/Opselon/NexusTradingForexBot](https://github.com/Opselon/NexusTradingForexBot) — 183★ / 27 forks
-- Open-source quantitative trading engine for XAUUSD with MT5 integration and a real-time web dashboard.
-- Rule-based market structure + ML-assisted research + full cost/risk math; demo-first, no signal hype.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=B550FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+profile!+%F0%9F%91%8B;Senior+Full-Stack+%26+Systems+Engineer+%F0%9F%9A%80;Building+trading+platforms+%26+network+infrastructure+%F0%9F%93%88;Clean+Architecture+%26+fail-closed+systems+%F0%9F%8F%9B%EF%B8%8F;AI+Automation+%26+Technical+SEO+%F0%9F%94%8E;Always+learning+new+things+%F0%9F%92%A1)](https://git.io/typing-svg)
 
-### 3. Subscription & Network-Infrastructure System (multi-country)
-- Build and operate a multi-country subscription/network-infrastructure service end to end: Linux fleet, per-country load balancers with background health probing, subscription delivery, payments, support tooling, encrypted verified backups.
-- Hard data-integrity invariant: one receipt equals exactly one confirmation, however it re-enters the system; duplicate entry cannot double-confirm.
-- Executed a live production cutover between countries after a server death and restored customer service from verified backups.
 
-### 4. Follow Money — Investment-Tracking Product
-- Terminal-style, information-dense interface: dense indicators, synthesized verdicts, staged capital-preservation planning.
-- Daily fresh, news-grounded analysis with original charts; accurate data and proprietary analysis over keyword stuffing.
+<br/>
 
-### 5. Himoora — Urmia Road-Assistance Website (client)
-**Live:** [emdadkhodrourmie.ir](https://emdadkhodrourmie.ir/)
-- Astro + Cloudflare Workers + D1, apex-canonical domain, HTTPS/HSTS, SEO-first information architecture.
-- Business registered and maintained across Google Maps, Neshan, and Balad.
+<!-- PROFILE VIEWS + FOLLOWERS BADGES -->
+![Profile Views](https://komarev.com/ghpvc/?username=Opselon&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/Opselon?style=for-the-badge&color=7c3aed&labelColor=0d1117&label=FOLLOWERS)
 
-### 6. Cloudflare Client Sites
-**Live:** [proshuteng.com](https://proshuteng.com/) · [guard.proshuteng.com](https://guard.proshuteng.com/) · [tehranlesar.ir](https://tehranlesar.ir/) · [aydaroozbayani.art](https://aydaroozbayani.art/) · **Code:** [tehran-laser](https://github.com/Opselon/tehran-laser)
-- Fast, SEO-ready Cloudflare sites for real businesses — clinic platform with CRM/accounting/SMS, engineering holding, product brand, bilingual artist portfolio.
-- Canonical domains, HSTS, sitemaps, structured metadata, RTL done properly.
+<!-- LIVE PLATFORM -->
+<br/>
 
-### 7. TeleMeetBot — Headless Meeting Streaming Bot
-**Code:** [TeleMeetBot (Go)](https://github.com/Opselon/TeleMeetBot-TeleMeetBot-implementation)
-- 100% Go headless streaming bot that joins Google Meet and presents any media link — one binary, no desktop session, no Selenium.
+**[NSE Platform — nexusverse.space](https://nexusverse.space)** — international trading platform: server-side engines, fail-closed risk, MT5 Bridge/Connector.
 
-### 8. Auto Telegram Forward — Routing/Automation Suite
-**Code:** [AutoTelegramForward](https://github.com/Opselon/AutoTelegramForward)
-- Message-routing suite: MTProto core, Go REST API, Rust + React dashboard, AI-assisted rewrite and filtering. (Supporting project.)
+**[Portfolio — freelancer.opcelon.workers.dev](https://freelancer.opcelon.workers.dev/)** · **[Himoora — emdadkhodrourmie.ir](https://emdadkhodrourmie.ir/)** · **[proshuteng.com](https://proshuteng.com/)** · **[tehranlesar.ir](https://tehranlesar.ir/)**
 
-## Stack
+</div>
 
-- **Languages:** Rust · Go · Python · C#/.NET · C · TypeScript/React · Swift
-- **Products:** websites · Android · iOS · desktop · backend APIs
-- **Data:** PostgreSQL · SQL Server · MySQL · RabbitMQ
-- **Infrastructure:** Linux · Docker · Kubernetes · network infrastructure · DevOps/CI-CD · Cloudflare
-- **Growth:** AI automation · technical SEO
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## Working with me
 
-- **Remote worldwide**, teamwork and PR/CI/review discipline; performance, efficiency, and clean architecture over feature bloat.
-- Languages: Turkish and Persian native, English working/professional, Arabic below intermediate, Kurdish elementary.
-- Rate: **$40/hour**, minimum project **$1,000**; sensitive systems (trading, payments, network infrastructure) **$60/hour**.
-- Contact: Telegram [@Capxi](https://t.me/Capxi) · Portfolio: [freelancer.opcelon.workers.dev](https://freelancer.opcelon.workers.dev/)
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Construction%20Worker%20Medium-Light%20Skin%20Tone.png" alt="Construction Worker" width="50" height="50" /> About Me
+
+<div align="left">
+
+```yaml
+name        : Mehrad InanLu
+alias       : Opselon
+location    : Urmia, Iran — Remote (worldwide)
+role        : [ Senior Full-Stack Engineer, Systems Engineer, Trading & Network Infrastructure ]
+interests   : [ Trading Platforms, AI Automation, Distributed Architecture, Technical SEO, DevOps ]
+stack       : [ Rust, Go, Python, C#, .NET, TypeScript, React, PostgreSQL ]
+experience  : ~7 years — antifragile engineering (2019–2022), freelance & own businesses (2022–present)
+education   : BSc Computer Engineering–Software, Shahid Beheshti University (GPA 18/20)
+status      : Architecting intelligent, high-performance systems 🛠️
+```
+</div>
+
+> *"Complexity is the enemy of reliability — architect it away."*
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Pick.png" alt="Hammer and Pick" width="50" height="50" /> Tech Stack
+
+
+<div align="center">
+
+| # | Category | Icons |
+|---|---|---|
+| 🔤 | **Languages** | [![](https://skillicons.dev/icons?i=rust,go,python,cs,ts,js,c)](#) |
+| 🎨 | **Frontend** | [![](https://skillicons.dev/icons?i=react,nextjs,tailwind,astro,html,css)](#) |
+| ⚙️ | **Backend & Data** | [![](https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,postgres,redis,sqlite)](#) |
+| 🤖 | **AI / ML** | [![](https://skillicons.dev/icons?i=pytorch,anaconda)](#) |
+| 🚀 | **DevOps** | [![](https://skillicons.dev/icons?i=github,git,docker,kubernetes,linux,cloudflare,nginx)](#) |
+| 🧰 | **Tools** | [![](https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,postman,vim,bash)](#) |
+| 🔎 | **Growth** | Technical SEO · SEO Automation · AI Automation · Analytics |
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="50" height="50" /> GitHub Stats
+
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Opselon&theme=tokyonight&border=00D4FF&ring=7C3AED&fire=FF6B6B&currStreakLabel=00D4FF)](https://git.io/streak-stats)
+
+
+<img src="https://github-readme-mwendwa.vercel.app/api?username=Opselon&show_icons=true&count_private=true&line_height=20&theme=tokyonight" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-mwendwa.vercel.app/api/top-langs/?username=Opselon&layout=compact&count_private=true&theme=tokyonight" width="49%" alt="Top Languages" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Opselon&theme=radical" alt="Most Commit Language" />
+
+</div>
+
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gem%20Stone.png" alt="Gem Stone" width="50" height="50" /> Featured Projects
+
+<div align="center">
+
+[![NexusTradingForexBot](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=NexusTradingForexBot&theme=tokyonight)](https://github.com/Opselon/NexusTradingForexBot)
+[![NSE-Connector](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=NSE-Connector&theme=tokyonight)](https://github.com/Opselon/NSE-Connector)
+[![NSE-Connector-Bridge](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=NSE-Connector-Bridge&theme=tokyonight)](https://github.com/Opselon/NSE-Connector-Bridge)
+[![TeleMeetBot](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=TeleMeetBot-TeleMeetBot-implementation&theme=tokyonight)](https://github.com/Opselon/TeleMeetBot-TeleMeetBot-implementation)
+[![AutoTelegramForward](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=AutoTelegramForward&theme=tokyonight)](https://github.com/Opselon/AutoTelegramForward)
+[![tehran-laser](https://github-readme-mwendwa.vercel.app/api/pin/?username=Opselon&repo=tehran-laser&theme=tokyonight)](https://github.com/Opselon/tehran-laser)
+
+**Live:** [nexusverse.space](https://nexusverse.space) · [freelancer.opcelon.workers.dev](https://freelancer.opcelon.workers.dev/) · [emdadkhodrourmie.ir](https://emdadkhodrourmie.ir/) · [proshuteng.com](https://proshuteng.com/) · [guard.proshuteng.com](https://guard.proshuteng.com/) · [tehranlesar.ir](https://tehranlesar.ir/) · [aydaroozbayani.art](https://aydaroozbayani.art/)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crown.png" alt="Crown" width="50" height="50" /> 3D Contribution Map
+
+<div align="center">
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart Increasing" width="50" height="50" /> Analytics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Opselon&theme=radical" alt="Repos per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Opselon&theme=radical" alt="Productive Time" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="50" height="50" /> Contribution Snake
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Opselon/Opselon/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Opselon/Opselon/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/Opselon/Opselon/output/github-contribution-grid-snake.svg">
+</picture>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cowboy%20Hat%20Face.png" alt="Cowboy Hat Face" width="50" height="50" /> Contributions 
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Opselon/Opselon/output-pacman/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Opselon/Opselon/output-pacman/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Opselon/Opselon/output-pacman/pacman-contribution-graph.svg">
+</picture>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" alt="Memo" width="50" height="50" /> Quote
+
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight&border=true" alt="Dev Quote" height="270" />
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telephone%20Receiver.png" alt="Telephone Receiver" width="50" height="50" /> Connect With Me
+
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Capxi)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:opcelon@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=cloudflare&logoColor=white)](https://freelancer.opcelon.workers.dev/)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+<div align="center">
+
+<!-- FOOTER WAVE -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:00d4ff,100:0d1117&height=120&section=footer"/>
+
+**⭐ If you like what you see, consider starring some repos!**
+
+</div>
+
+</div>
